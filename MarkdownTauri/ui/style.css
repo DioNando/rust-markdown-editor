@@ -105,14 +105,14 @@ body {
   user-select: none;
 }
 
-/* Icônes Google Material Symbols */
+/* Icônes Phosphor : graisse Regular, « Fill » pour l'état actif ou survolé */
 .ms {
-  font-family: "Material Symbols Rounded";
-  font-weight: 400; font-size: 20px; line-height: 1;
+  display: inline-block;
+  font-family: "Phosphor"; font-style: normal; font-weight: normal;
+  font-size: 20px; line-height: 1;
   letter-spacing: normal; text-transform: none; white-space: nowrap; direction: ltr;
-  font-feature-settings: "liga";
-  font-variation-settings: "FILL" 0, "wght" 400, "opsz" 20;
-  transition: font-variation-settings var(--ease);
+  -webkit-font-smoothing: antialiased;
+  speak: never;
 }
 [data-theme="light"] .when-dark, [data-theme="dark"] .when-light { display: none; }
 
@@ -129,7 +129,7 @@ button {
 button:active { transform: scale(0.97); }
 button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 button .ms { font-size: 19px; }
-button:hover .ms { font-variation-settings: "FILL" 1, "wght" 400, "opsz" 20; }
+button:hover .ms { font-family: "Phosphor-Fill"; }
 
 /* Bouton pilule principal (encre) : légère élévation au survol */
 .btn-primary { background: var(--primary); color: var(--on-primary); border-radius: var(--radius-pills); padding: 0 20px; }
@@ -149,7 +149,7 @@ button.icon { width: 36px; padding: 0; justify-content: center; }
 .file .logo {
   display: grid; place-items: center; width: 32px; height: 32px; flex: none;
   border-radius: 10px; background: var(--mint); color: var(--color-ink);
-  font-size: 19px; font-variation-settings: "FILL" 1, "wght" 400, "opsz" 20;
+  font-size: 19px; font-family: "Phosphor-Fill";
   rotate: -4deg; box-shadow: var(--shadow-subtle);
 }
 .file .logo svg { width: 19px; height: 19px; }
@@ -169,13 +169,13 @@ button.icon { width: 36px; padding: 0; justify-content: center; }
 .segmented button:hover { color: var(--text); background: transparent; }
 .segmented button.active { background: var(--marigold); color: var(--color-ink); }
 [data-theme="dark"] .segmented button.active { color: var(--text); }
-.segmented button.active .ms { font-variation-settings: "FILL" 1, "wght" 400, "opsz" 20; }
+.segmented button.active .ms { font-family: "Phosphor-Fill"; }
 
 .actions { justify-self: end; display: flex; align-items: center; gap: 4px; }
 .sep { width: 1px; height: 20px; background: var(--border); margin: 0 6px; }
 #btn-split.on { background: var(--periwinkle); color: var(--color-ink); }
 [data-theme="dark"] #btn-split.on { color: var(--text); }
-#btn-split.on .ms { font-variation-settings: "FILL" 1, "wght" 400, "opsz" 20; }
+#btn-split.on .ms { font-family: "Phosphor-Fill"; }
 
 /* ---------- Zone de travail : panneaux ---------- */
 .workspace { display: flex; gap: 20px; min-height: 0; padding: 0 20px 4px; }
@@ -225,7 +225,7 @@ button.icon { width: 36px; padding: 0; justify-content: center; }
 .tab.active { color: var(--text); background: color-mix(in srgb, var(--surface) 55%, transparent); }
 .group.focused .tab.active { background: var(--surface); box-shadow: var(--shadow-subtle); }
 .tab-icon { font-size: 17px; }
-.group.focused .tab.active .tab-icon { font-variation-settings: "FILL" 1, "wght" 400, "opsz" 20; }
+.group.focused .tab.active .tab-icon { font-family: "Phosphor-Fill"; }
 .tab-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 button.tab-close {
@@ -363,8 +363,8 @@ button.tab-new:hover { background: var(--surface); box-shadow: var(--shadow-subt
 }
 .markdown input[type="checkbox"]:checked { background: var(--mint); border-color: var(--mint); }
 .markdown input[type="checkbox"]:checked::after {
-  content: "check"; font: 400 15px/1 "Material Symbols Rounded"; font-feature-settings: "liga";
-  font-variation-settings: "wght" 600; color: var(--color-ink);
+  content: "\e182"; font: 15px/1 "Phosphor-Fill";
+  color: var(--color-ink);
 }
 .markdown li:has(> input:checked) { color: var(--text-muted); text-decoration: line-through; text-decoration-color: var(--text-faint); }
 
@@ -425,7 +425,7 @@ button.tab-new:hover { background: var(--surface); box-shadow: var(--shadow-subt
 .drop-card .ms {
   display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 6px;
   border-radius: 16px; background: var(--mint); color: var(--color-ink);
-  font-size: 30px; font-variation-settings: "FILL" 1, "wght" 400, "opsz" 40;
+  font-size: 30px; font-family: "Phosphor-Fill";
 }
 .drop-card strong { font: 400 26px/1.2 var(--font-serif); letter-spacing: -0.02em; color: var(--text); }
 
@@ -529,7 +529,7 @@ button.tab-new:hover { background: var(--surface); box-shadow: var(--shadow-subt
    ===================================================================== */
 #btn-outline.on, #btn-more.on { background: var(--mint); color: var(--color-ink); }
 [data-theme="dark"] #btn-outline.on, [data-theme="dark"] #btn-more.on { color: var(--text); }
-#btn-outline.on .ms { font-variation-settings: "FILL" 1, "wght" 400, "opsz" 20; }
+#btn-outline.on .ms { font-family: "Phosphor-Fill"; }
 @media (max-width: 740px) { #btn-save-as { display: none; } }
 
 /* =====================================================================

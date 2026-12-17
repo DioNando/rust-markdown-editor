@@ -249,8 +249,7 @@ function renderTabs(g) {
     tab.setAttribute("role", "tab");
 
     const icon = document.createElement("span");
-    icon.className = "ms tab-icon";
-    icon.textContent = "description";
+    icon.className = "ms tab-icon ph-file-text";
 
     const name = document.createElement("span");
     name.className = "tab-name";
@@ -259,7 +258,7 @@ function renderTabs(g) {
     const close = document.createElement("button");
     close.className = "tab-close";
     close.title = "Fermer (Ctrl+W)";
-    close.innerHTML = '<span class="ms">close</span>';
+    close.innerHTML = '<span class="ms ph-x"></span>';
 
     tab.append(icon, name, close);
     frag.appendChild(tab);
