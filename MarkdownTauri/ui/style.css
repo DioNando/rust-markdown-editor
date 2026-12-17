@@ -558,7 +558,9 @@ button.outline-item {
 }
 button.outline-item:active { transform: none; }
 button.outline-item[style*="--lvl: 0"] { color: var(--text); font-weight: 500; }
-button.outline-item:hover { background: var(--hover); color: var(--text); }
+/* Survol : pas de fond, le texte prend la couleur des marques de titre (papaye) */
+button.outline-item { transition: color var(--ease); }
+button.outline-item:hover { background: transparent; color: var(--syn-heading-mark); }
 button.outline-item.active { background: var(--marigold); color: var(--color-ink); }
 [data-theme="dark"] button.outline-item.active { color: var(--text); }
 .outline-empty { margin: 4px 10px; color: var(--text-muted); font-size: 13px; }
